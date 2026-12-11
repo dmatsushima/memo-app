@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     default: env.NEXT_PUBLIC_APP_NAME,
     template: `%s | ${env.NEXT_PUBLIC_APP_NAME}`
   },
-  description: "TyepScript/Next.jsの学習用メモアプリ",
+  description: "TypeScript/Next.jsの学習用メモアプリ",
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
