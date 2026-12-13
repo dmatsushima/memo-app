@@ -11,7 +11,7 @@ export function formatDateTime(iso: string): string {
     return dateTimeFormatter.format(new Date(iso));
 }
 
-const relativeFormatter = new Intl.RelativeTimeFormat("jp-JP", {
+const relativeFormatter = new Intl.RelativeTimeFormat("ja-JP", {
     numeric: "auto",
 });
 
