@@ -11,7 +11,7 @@ export function formatDateTime(iso: string): string {
     return dateTimeFormatter.format(new Date(iso));
 }
 
-const relativeFormatter = new Intl.RelativeTimeFormat("jap-JP", {
+const relativeFormatter = new Intl.RelativeTimeFormat("jp-JP", {
     numeric: "auto",
 });
 
@@ -22,7 +22,7 @@ export function formatRelativeTime(iso: string, now: Date = new Date()): string 
     if (abs < 60) return relativeFormatter.format(diffSeconds, "second");
     if (abs < 3600) return relativeFormatter.format(Math.round(diffSeconds / 60), "minute");
     if (abs < 86400) return relativeFormatter.format(Math.round(diffSeconds / 3600), "hour");
-    if (abs < 259200) return relativeFormatter.format(Math.round(diffSeconds / 86400), "day");
+    if (abs < 2592000) return relativeFormatter.format(Math.round(diffSeconds / 86400), "day");
     return formatDateTime(iso);
 }
 

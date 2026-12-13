@@ -1,7 +1,7 @@
-import type { Memo, MemoQuery, SortOder } from './types';
+import type { Memo, MemoQuery, SortOrder } from './types';
 import { assertNever } from './utils';
 
-function compareBySort(sort: SortOder): (a: Memo, b: Memo) => number {
+function compareBySort(sort: SortOrder): (a: Memo, b: Memo) => number {
     switch (sort) {
         case "newest":
             return (a, b) => b.createdAt.localeCompare(a.createdAt);

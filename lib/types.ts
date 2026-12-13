@@ -1,4 +1,4 @@
-export type SortOder = "newest" | "oldest" | "title";
+export type SortOrder = "newest" | "oldest" | "title";
 
 export interface Memo {
     id: string;
@@ -17,7 +17,7 @@ export type MemoPatch = Partial<MemoInput>;
 export interface MemoQuery {
     q?: string;
     tag?: string;
-    sort: SortOder;
+    sort: SortOrder;
 }
 
 export interface MemoStats {
