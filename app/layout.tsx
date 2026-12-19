@@ -45,6 +45,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
             </nav>
           </div>
         </header>
+        <div className="mx-auto w-full max-w-3xl flex-1 px-4 py-8">{children}</div>
         <footer className="border-t border-zinc-200 py-4 text-center text-xs text-zinc-500 dark:border-zinc-800">
           TypeScript/Next.jsの学習用メモアプリ
         </footer>
